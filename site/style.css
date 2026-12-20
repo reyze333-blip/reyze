@@ -231,7 +231,6 @@ h1:not(.polished) span {
 h1.polished canvas { display: block }
 h1.polished span { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden }
 .intro { position: absolute; top: 53.1%; text-align: center; pointer-events: none }
-.intro p { font-size: min(1.03rem,2.38vh); line-height: 1.32; text-shadow: 0 1px 5px #000, 0 0 10px black }
 .down { margin-top: min(1.7rem,3.8vh); width: 3.25rem; height: 3.25rem; pointer-events: auto }
 .down svg { transform: rotate(90deg) }
 
@@ -336,7 +335,6 @@ footer { text-align: center; font-size: .85rem; padding: 1.15rem 0; color: var(-
   .wrap { width: 92% }
   .title-area { width: 87vw }
   .intro { top: 50% }
-  .intro p { font-size: 1.16rem }
   .down { width: 3.8rem; height: 3.8rem }
   .display { font-size: 6.5vw }
   h2 { font-size: 5.6vw }
@@ -374,7 +372,6 @@ footer { text-align: center; font-size: .85rem; padding: 1.15rem 0; color: var(-
   .wrap { width: 89% }
   .title-area { width: 94vw; top: 42% }
   .intro { top: max(49%,calc(42% + 9vw)) }
-  .intro p { font-size: clamp(1.02rem,3.55vw,1.25rem); line-height: 1.45 }
   .shade {
     background: radial-gradient(ellipse 71% 21% at 50% 53%,#010207ea 5%,#02030685 55%,transparent 100%),
       linear-gradient(#020308d9, transparent 15%);
