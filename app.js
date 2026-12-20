@@ -1,7 +1,7 @@
 import { makeMeadow } from './meadow.js'
 import { makeMetal } from './metal.js'
 import { random,range } from './gl.js'
-import './works.js'
+import './works.js?v=3'
 
 const el = selector => document.querySelector(selector)
 const header = el('header'), menu = el('.menu')
