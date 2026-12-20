@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#030408">
-  <title>reyze studio — портфолио</title>
-  <meta name="description" content="Интерактивные сайты, графика и анимация. Работы, цены и контакты reyze studio.">
+  <title data-en="reyze studio — portfolio">reyze studio — портфолио</title>
+  <meta name="description" data-en-content="Interactive websites, graphics and motion design. Explore work, pricing and contact details for reyze studio." content="Интерактивные сайты, графика и анимация. Работы, цены и контакты reyze studio.">
   <link rel="icon" href="art/flower.svg" type="image/svg+xml">
   <link rel="preload" as="font" type="font/ttf" href="fonts/unbounded.ttf" crossorigin>
   <link rel="preload" as="font" type="font/ttf" href="fonts/Onest.ttf" crossorigin>
@@ -26,13 +26,18 @@
   </div>
   <header>
     <a class="brand" href="#home" lang="en">reyze studio</a>
-    <nav id="navigation" aria-label="Основное меню">
-      <a href="#works">Работы</a>
-      <a href="#prices">Цены</a>
-      <a href="#process">Как работаю</a>
+    <nav id="navigation" aria-label="Основное меню" data-en-label="Main navigation">
+      <a href="#works" data-en="Work">Работы</a>
+      <a href="#prices" data-en="Pricing">Цены</a>
+      <a href="#process" data-en="Process">Как работаю</a>
     </nav>
-    <a class="button write" href="https://t.me/youngreyze" target="_blank" rel="noopener noreferrer">Написать</a>
-    <button class="menu" aria-label="Меню" aria-expanded="false" aria-controls="navigation"><i></i><i></i></button>
+    <div class="language" role="group" aria-label="Язык сайта" data-en-label="Language">
+      <button type="button" lang="ru" aria-label="Русский" aria-pressed="true">RU</button>
+      <span aria-hidden="true">/</span>
+      <button type="button" lang="en" aria-label="English" aria-pressed="false">EN</button>
+    </div>
+    <a class="button write" href="https://t.me/youngreyze" target="_blank" rel="noopener noreferrer" data-en="Contact">Написать</a>
+    <button class="menu" aria-label="Меню" data-en-label="Menu" aria-expanded="false" aria-controls="navigation"><i></i><i></i></button>
   </header>
   <main>
     <section class="hero" id="home">
@@ -40,38 +45,38 @@
         <h1 lang="en"><span>made by reyze</span><canvas aria-hidden="true"></canvas></h1>
       </div>
       <div class="intro">
-        <p>Визуал, который я создаю вместе с ИИ.<br>Вырастает из идеи, а не из шаблона.</p>
-        <a class="circle down" href="#works" aria-label="Перейти к работам"><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        <p><span data-en="I create visuals with AI.">Визуал, который я создаю вместе с ИИ.</span><br><span data-en="Each one grows from an original idea.">Вырастает из идеи, а не из шаблона.</span></p>
+        <a class="circle down" href="#works" aria-label="Перейти к работам" data-en-label="View my work"><svg aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
     </section>
     <section id="works">
       <div class="wrap">
-        <h2 class="display">мои работы</h2>
+        <h2 class="display" data-en="my work">мои работы</h2>
         <div class="projects">
           <button class="card" data-gallery="aera" aria-haspopup="dialog">
             <span class="fan" aria-hidden="true"></span>
             <span class="copy">
-              <small>Концепт · Витрина товара</small>
+              <small data-en="Concept · Product showcase">Концепт · Витрина товара</small>
               <strong>Aera Audio</strong>
-              <span class="desc">Выберите цвет наушников и рассмотрите детали корпуса под лупой.</span>
+              <span class="desc" data-en="Pick a finish and zoom in to see the details of the headphones.">Выберите цвет наушников и рассмотрите детали корпуса под лупой.</span>
               <span class="circle"><svg aria-hidden="true"><use href="#arrow"/></svg></span>
             </span>
           </button>
           <button class="card" data-gallery="forma" aria-haspopup="dialog">
             <span class="fan" aria-hidden="true"></span>
             <span class="copy">
-              <small>Концепт · Сайт бюро</small>
+              <small data-en="Concept · Architecture studio">Концепт · Сайт бюро</small>
               <strong>Forma</strong>
-              <span class="desc">Три дома на берегу моря, в горах и в пустыне. Листайте галерею свайпом или стрелками.</span>
+              <span class="desc" data-en="Explore three homes by the sea, in the mountains and in the desert. Swipe or use the arrows.">Три дома на берегу моря, в горах и в пустыне. Листайте галерею свайпом или стрелками.</span>
               <span class="circle"><svg aria-hidden="true"><use href="#arrow"/></svg></span>
             </span>
           </button>
           <button class="card" data-gallery="flux" aria-haspopup="dialog">
             <span class="fan" aria-hidden="true"></span>
             <span class="copy">
-              <small>Эксперимент · 3D в браузере</small>
+              <small data-en="Experiment · Interactive 3D">Эксперимент · 3D в браузере</small>
               <strong>Flux</strong>
-              <span class="desc">Проведите по скульптуре, чтобы повернуть её и поймать блик на поверхности.</span>
+              <span class="desc" data-en="Move across the sculpture to turn it and watch the light play across its surface.">Проведите по скульптуре, чтобы повернуть её и поймать блик на поверхности.</span>
               <span class="circle"><svg aria-hidden="true"><use href="#arrow"/></svg></span>
             </span>
           </button>
@@ -81,57 +86,57 @@
     <section id="prices">
       <div class="wrap">
         <div class="price-heading">
-          <h2><em>сколько</em> стоит</h2>
-          <p>Точная цена зависит от задачи — напиши, что нужно, и я посчитаю.</p>
+          <h2><em data-en="my">сколько</em> <span data-en="rates">стоит</span></h2>
+          <p data-en="Tell me what you need and I’ll send you a quote for your project.">Точная цена зависит от задачи — напиши, что нужно, и я посчитаю.</p>
         </div>
         <div class="rates">
           <a href="https://t.me/youngreyze" target="_blank" rel="noopener noreferrer">
-            <strong>аватар</strong><span>Узнаваемая иконка, которая читается даже в кружке 40 пикселей.</span>
-            <b>от 150 ₽</b><small>заказать →</small>
+            <strong data-en="avatar">аватар</strong><span data-en="A distinctive profile icon that stays clear even at 40 pixels.">Узнаваемая иконка, которая читается даже в кружке 40 пикселей.</span>
+            <b data-en="from ₽150">от 150 ₽</b><small data-en="order →">заказать →</small>
           </a>
           <a href="https://t.me/youngreyze" target="_blank" rel="noopener noreferrer">
-            <strong>баннер</strong><span>Шапка профиля 1920×480 или обложка под размеры нужной площадки.</span>
-            <b>от 200 ₽</b><small>заказать →</small>
+            <strong data-en="banner">баннер</strong><span data-en="A 1920×480 profile banner or a cover sized for your platform.">Шапка профиля 1920×480 или обложка под размеры нужной площадки.</span>
+            <b data-en="from ₽200">от 200 ₽</b><small data-en="order →">заказать →</small>
           </a>
           <a href="https://t.me/youngreyze" target="_blank" rel="noopener noreferrer">
-            <strong>превью</strong><span>Обложка для видео или записи стрима 1280×720, которая выделяется в ленте.</span>
-            <b>от 300 ₽</b><small>заказать →</small>
+            <strong data-en="thumbnail">превью</strong><span data-en="A 1280×720 thumbnail that helps your video or stream replay stand out in the feed.">Обложка для видео или записи стрима 1280×720, которая выделяется в ленте.</span>
+            <b data-en="from ₽300">от 300 ₽</b><small data-en="order →">заказать →</small>
           </a>
           <a href="https://t.me/youngreyze" target="_blank" rel="noopener noreferrer">
-            <strong>оформление стрима</strong><span>Офлайн-экран, панели канала, вертикальная обложка — всё в одном стиле.</span>
-            <b>от 700 ₽</b><small>заказать →</small>
+            <strong data-en="stream graphics">оформление стрима</strong><span data-en="A matching offline screen, channel panels and vertical cover.">Офлайн-экран, панели канала, вертикальная обложка — всё в одном стиле.</span>
+            <b data-en="from ₽700">от 700 ₽</b><small data-en="order →">заказать →</small>
           </a>
           <a href="https://t.me/youngreyze" target="_blank" rel="noopener noreferrer">
-            <strong>презентация</strong><span>Слайды для учёбы, работы или проекта: аккуратно, читаемо, в одном стиле.</span>
-            <b>по запросу</b><small>заказать →</small>
+            <strong data-en="presentation">презентация</strong><span data-en="Clear, consistent slides for a class, a pitch or a presentation at work.">Слайды для учёбы, работы или проекта: аккуратно, читаемо, в одном стиле.</span>
+            <b data-en="on request">по запросу</b><small data-en="order →">заказать →</small>
           </a>
           <a href="https://t.me/youngreyze" target="_blank" rel="noopener noreferrer">
-            <strong>своя идея</strong><span>Логотип, знак или что-то, чего нет в списке? Опиши — посчитаю под задачу.</span>
-            <b>по запросу</b><small>написать →</small>
+            <strong data-en="custom project">своя идея</strong><span data-en="Need a logo, a symbol or something else? Send me your idea for a custom quote.">Логотип, знак или что-то, чего нет в списке? Опиши — посчитаю под задачу.</span>
+            <b data-en="on request">по запросу</b><small data-en="get in touch →">написать →</small>
           </a>
         </div>
       </div>
     </section>
     <section id="process">
       <div class="wrap">
-        <h2><em>как я</em> работаю</h2>
+        <h2><em data-en="how I">как я</em> <span data-en="work">работаю</span></h2>
         <ol class="steps">
-          <li><span>01</span><h3>Заявка</h3><p>Пишешь в Telegram, что нужно: площадка, ник, настроение и примеры, которые нравятся.</p></li>
-          <li><span>02</span><h3>Предоплата</h3><p>Обсуждаем детали и цену. Вносишь 50% — и я начинаю.</p></li>
-          <li><span>03</span><h3>Эскиз и правки</h3><p>Показываю первый вариант. Две правки бесплатно, дальше — 50 ₽ за каждую.</p></li>
-          <li><span>04</span><h3>Готовые файлы</h3><p>Оплачиваешь остаток и получаешь PNG/JPG в двух размерах: обычном и HQ.</p></li>
+          <li><span>01</span><h3 data-en="Brief">Заявка</h3><p data-en="Send me your platform, handle, the mood you want and a few references on Telegram.">Пишешь в Telegram, что нужно: площадка, ник, настроение и примеры, которые нравятся.</p></li>
+          <li><span>02</span><h3 data-en="Deposit">Предоплата</h3><p data-en="We agree on the details and price. I start work once I receive a 50% deposit.">Обсуждаем детали и цену. Вносишь 50% — и я начинаю.</p></li>
+          <li><span>03</span><h3 data-en="Draft and revisions">Эскиз и правки</h3><p data-en="I send you a first draft. Two revisions are included. Additional revisions cost ₽50 each.">Показываю первый вариант. Две правки бесплатно, дальше — 50 ₽ за каждую.</p></li>
+          <li><span>04</span><h3 data-en="Final files">Готовые файлы</h3><p data-en="Once you pay the balance, I send the PNG or JPG files in standard and high resolution.">Оплачиваешь остаток и получаешь PNG/JPG в двух размерах: обычном и HQ.</p></li>
         </ol>
         <ul class="terms">
-          <li>обычно — за сутки</li><li>предоплата 50%</li><li>2 правки бесплатно</li><li>png/jpg + hq</li>
+          <li data-en="usually within 24 hours">обычно — за сутки</li><li data-en="50% deposit">предоплата 50%</li><li data-en="2 revisions included">2 правки бесплатно</li><li>png/jpg + hq</li>
         </ul>
       </div>
     </section>
     <section id="contacts">
       <div class="wrap">
-        <h2><em>есть</em> проект?</h2>
-        <p>Напиши, что нужно, — отвечу с идеей и сроками.</p>
+        <h2><em data-en="got a">есть</em> <span data-en="project?">проект?</span></h2>
+        <p data-en="Tell me what you need. I’ll reply with an idea and a timeline.">Напиши, что нужно, — отвечу с идеей и сроками.</p>
         <div class="links">
-          <a href="https://t.me/youngreyze" class="button" rel="noopener noreferrer" target="_blank">Написать @youngreyze</a>
+          <a href="https://t.me/youngreyze" class="button" rel="noopener noreferrer" target="_blank" data-en="Message @youngreyze">Написать @youngreyze</a>
           <a href="mailto:reyze333@gmail.com" class="button">reyze333@gmail.com ↗</a>
         </div>
       </div>
@@ -142,15 +147,15 @@
     <div class="viewer">
       <div class="viewer-top">
         <div><h3 id="galleryTitle"></h3><span class="hint"></span></div>
-        <button class="circle dismiss" aria-label="Закрыть"><svg aria-hidden="true"><use href="#close"/></svg></button>
+        <button class="circle dismiss" aria-label="Закрыть" data-en-label="Close"><svg aria-hidden="true"><use href="#close"/></svg></button>
       </div>
       <div class="slide"></div>
-      <div class="variants" role="group" aria-label="Варианты"></div>
+      <div class="variants" role="group" aria-label="Варианты" data-en-label="Options"></div>
       <div class="viewer-bottom">
-        <button class="circle back" aria-label="Предыдущий вариант"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        <button class="circle back" aria-label="Предыдущий вариант" data-en-label="Previous option"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
         <span class="counter" aria-live="polite"></span>
-        <button class="circle next" aria-label="Следующий вариант"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
-        <a class="button discuss" href="https://t.me/youngreyze" target="_blank" rel="noopener noreferrer">Обсудить проект ↗</a>
+        <button class="circle next" aria-label="Следующий вариант" data-en-label="Next option"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        <a class="button discuss" href="https://t.me/youngreyze" target="_blank" rel="noopener noreferrer" data-en="Discuss a project ↗">Обсудить проект ↗</a>
       </div>
     </div>
   </dialog>

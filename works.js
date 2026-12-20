@@ -1,21 +1,22 @@
 import {paintFlux} from './flux.js'
 import {range} from './gl.js'
+import {localize} from './language.js'
 
 const projects={
   aera:{
-    labels:['Медь','Графит','Кобальт'],
+    get labels(){ return localize(['Медь','Графит','Кобальт'],['Copper','Graphite','Cobalt']) },
     title:'Aera Audio',
-    caption:'Нажмите на наушники для увеличения'
+    get caption(){ return localize('Нажмите на наушники для увеличения','Select the headphones to zoom in') }
   },
   forma:{
     labels:['Costa','Nord','Duna'],
     title:'Forma',
-    caption:'Листайте дома свайпом или стрелками'
+    get caption(){ return localize('Листайте дома свайпом или стрелками','Swipe or use the arrows to explore the homes') }
   },
   flux:{
-    labels:['Узел','Орбита','Петля'],
+    get labels(){ return localize(['Узел','Орбита','Петля'],['Knot','Orbit','Loop']) },
     title:'Flux',
-    caption:'Водите по сцене, чтобы повернуть фигуру'
+    get caption(){ return localize('Водите по сцене, чтобы повернуть фигуру','Move across the scene to rotate the sculpture') }
   }
 }
 const dialog=document.querySelector('dialog')
@@ -31,13 +32,13 @@ function artwork(key,id,live=false) {
   if(key==='aera'){
     visual.innerHTML=`<span class="product-title">Aera<span>®</span></span>
       <span class="mark">SOUND SERIES</span><span class="model">ONE</span>
-      <span class="product-photo"><img draggable="false" alt="Наушники Aera One, ${label}" src="art/aera.webp"></span>
+      <span class="product-photo"><img draggable="false" alt="${localize('Наушники Aera One','Aera One headphones')}, ${label}" src="art/aera.webp"></span>
       <span class="finish">0${id+1} / 03 &nbsp; ${label}</span>`
     if(live) {
       const area=visual.querySelector('.product-photo')
       const zoom=document.createElement('button')
       zoom.className='magnifier'
-      zoom.setAttribute('aria-label','Увеличить детали наушников')
+      zoom.setAttribute('aria-label',localize('Увеличить детали наушников','Magnify headphone details'))
       zoom.setAttribute('aria-pressed','false')
       zoom.innerHTML='<span></span>'
       function position(e) {
@@ -56,8 +57,9 @@ function artwork(key,id,live=false) {
       area.append(zoom)
     }
   } else if (key==='forma') {
+    const location=localize(['Майорка','Тироль','Намиб'],['Mallorca','Tyrol','Namib'])[id]
     visual.innerHTML=`<span class="landscape"></span><span class="studio">FORMA</span><span class="mark">ARCHITECTURE</span>
-      <span class="villa">${label}</span><span class="location">${['Майорка','Тироль','Намиб'][id]} &nbsp; / &nbsp; 0${id+1}</span>`
+      <span class="villa">${label}</span><span class="location">${location} &nbsp; / &nbsp; 0${id+1}</span>`
   } else {
     visual.innerHTML=`<span class="flux-sign">FLUX</span><span class="mark">FORM STUDIES</span><canvas aria-hidden="true"></canvas>
       <span class="serial">FIG. 0${id+1}</span><span class="axis">+ &nbsp; + &nbsp; +</span>`
@@ -103,7 +105,9 @@ function openDemo(button) {
 for(const button of document.querySelectorAll('.card')) {
   const fan=button.querySelector('.fan')
   const key=button.dataset.gallery
-  fan.append(...[0,1,2].map(i=>artwork(key,i)))
+  const renderFan=()=>fan.replaceChildren(...[0,1,2].map(i=>artwork(key,i)))
+  renderFan()
+  if(key!=='flux') document.addEventListener('reyze:language',renderFan)
   button.addEventListener('click',()=>openDemo(button))
 }
 dialog.querySelector('.dismiss').addEventListener('click',()=>dialog.close())

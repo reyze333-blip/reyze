@@ -18,7 +18,7 @@ function showNav(active) {
   if(active) el('nav a').focus({preventScroll:true})
 }
 menu.addEventListener('click',()=>showNav(!header.classList.contains('expanded')))
-document.addEventListener('click',e=>{ if (!menu.contains(e.target)) showNav(false) })
+document.addEventListener('click',e=>{ if (!menu.contains(e.target) && !e.target.closest('.language')) showNav(false) })
 document.addEventListener('keydown',e=>{
   if(e.key==='Escape' && header.classList.contains('expanded')) {
     showNav(false)
