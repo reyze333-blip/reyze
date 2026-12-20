@@ -1,6 +1,6 @@
 import {paintFlux} from './flux.js'
 import {range} from './gl.js'
-import {localize} from './language.js'
+import {localize} from './language.js?v=3'
 
 const projects={
   aera:{
